@@ -1,22 +1,3 @@
-# Ejecucion del PipeLine
-
-1. **Activación** : Se ejecuta automáticamente al hacer push o pull_request a la rama main.
-
-2. **Checkout** : Obtiene el código del repositorio para trabajar sobre él.
-
-3. **Configuración de Python** : Instala la versión 3.10 para correr el proyecto y las herramientas.
-
-4. **Instalación de dependencias** : Actualiza pip e instala flake8, pytest y pytest-cov (y requirements.txt si existe).
-
-5. **Linter (flake8)** : Revisa el código y marca errores críticos; si hay errores el flujo se detiene.
-
-6. **Build** : Compila a bytecode (compileall) para detectar problemas de sintaxis antes de probar.
-
-7. **Pruebas con cobertura** : Ejecuta pytest midiendo cobertura sobre src y exige mínimo 80%; si fallan tests o baja la cobertura se corta el workflow.
-
-8. **Resultado final** : Si todas las etapas pasan el pipeline termina correcto; cualquier fallo interrumpe el proceso.
-
-
 # RESPUESTAS
 ## PARTE 1
 
